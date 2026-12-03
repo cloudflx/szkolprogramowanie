@@ -1,3 +1,3 @@
-#fullstack open
+#fullstackopen
 
-kozinski norbert
+koziński norbert

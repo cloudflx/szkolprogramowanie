@@ -1,3 +1,3 @@
-#fullstack open
+#fullstackopen
 
-kozinskin Norbert
+koziński norbert 4c
