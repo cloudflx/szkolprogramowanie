@@ -3,7 +3,6 @@ import { useState } from "react";
 const Button = ({ handleClick, feedback }) => (
   <button onClick={handleClick}>{feedback}</button>
 );
-
 const StatisticLine = ({ text, value }) => {
   return (
     <tr>
@@ -12,16 +11,13 @@ const StatisticLine = ({ text, value }) => {
     </tr>
   );
 };
-
 const Statistics = ({ good, neutral, bad }) => {
   const all = good + neutral + bad;
   const average = ((good - bad) / all).toFixed(1);
   const positive = ((good / all) * 100).toFixed(1);
-
   if (all == 0) {
     return <p>No feedback given</p>;
   }
-
   return (
     <table>
       <tbody>
@@ -35,7 +31,6 @@ const Statistics = ({ good, neutral, bad }) => {
     </table>
   );
 };
-
 const App = () => {
   const [good, setGood] = useState(0);
   const [neutral, setNeutral] = useState(0);

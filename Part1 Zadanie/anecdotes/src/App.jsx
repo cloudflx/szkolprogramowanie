@@ -11,10 +11,8 @@ const App = () => {
     "Programming without an extremely heavy use of console.log is same as if a doctor would refuse to use x-rays or blood tests when dianosing patients.",
     "The only way to go fast, is to go well.",
   ];
-
   const [selected, setSelected] = useState(0);
   const [votes, setVotes] = useState(new Array(anecdotes.length).fill(0));
-
   const getNextAnecdote = () => {
     while (true) {
       const randomNumber = Math.floor(Math.random() * anecdotes.length);
@@ -24,7 +22,6 @@ const App = () => {
       }
     }
   };
-
   const voteAnecdote = () => {
     const copyOfVotes = [...votes];
     copyOfVotes[selected] += 1;
@@ -34,7 +31,6 @@ const App = () => {
   const getMostVotes = () => {
     return votes.indexOf(Math.max(...votes));
   };
-
   return (
     <>
       <h1>Anecdote of the day</h1>
@@ -48,5 +44,4 @@ const App = () => {
     </>
   );
 };
-
 export default App;
